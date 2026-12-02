@@ -55,6 +55,7 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 - [Offline Password Manager](https://play.google.com/store/apps/details?id=com.jackappsdev.password_manager) - Minimalistic & secure password manager with phone app. [(source code)](https://github.com/jagadeesh-k-2802/password-manager-compose)
 - [SimpleWear](https://play.google.com/store/apps/details?id=com.thewizrd.simplewear) - Control simple actions on your Android device from your Wear OS Watch. [(source code)](https://github.com/SimpleAppProjects/SimpleWear)
 - [Herold](https://github.com/chackrahunter/herold) - Toolkit for using a Galaxy Watch with an iPhone and no Google account: iPhone notifications over ANCS, health measurements, an account-free app store and a watch face.
+- [Wear for AnkiDroid](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid) - Review AnkiDroid flashcards from your wrist, with grades written back to AnkiDroid. Unofficial companion app. [(source code)](https://github.com/nikosavola/Wear-for-AnkiDroid)
 
 <details>
 <summary>💰 Paid apps</summary>
