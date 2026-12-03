@@ -43,6 +43,7 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 <summary>🪙 Apps with in app purchases (IAP)</summary>
 
 > - [Empirical Health](https://play.google.com/store/apps/details?id=com.empiricalhealth.EmpiricalHealth) - Optimize your heart health using your WearOS data, including working with real doctors.
+> - [Vayu: Guided Breathwork](https://play.google.com/store/apps/details?id=com.prana.vayu) - Haptic-guided breathwork that taps each inhale, hold and exhale on your wrist, so you can follow a session with your eyes closed while the watch reads your heart rate.
 
 </details>
 
