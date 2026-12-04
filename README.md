@@ -28,6 +28,9 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 
 <details open>
 <summary>🪙 Apps with in app purchases (IAP)</summary>
+
+> - [NØX](https://play.google.com/store/apps/details?id=norulab.nox.organism) - Bring the creature you raise on your phone to a Wear OS 6 watch face that animates when the screen wakes.
+
 </details>
 
 <details>
