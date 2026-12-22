@@ -15,6 +15,7 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
    - [Utilities](#utilities)
    - [Weather](#weather)
    - [Music Players](#music-players)
+   - [Free Watch Faces](#free-watch-faces)
 - [Tools](#tools)
    - [Watch Faces](#watch-faces)
    - [Guides](#guides)
@@ -74,6 +75,10 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 ### Music Players
 
 - [Cassette](https://github.com/AdamNiederer/cassette/releases) - A local music player for Wear OS. [(source code)](https://github.com/adamniederer/cassette)
+
+### Free Watch Faces
+
+- [Clearhand](https://play.google.com/store/apps/details?id=com.turbokast.wearface.clearhand) - Simple, elegant analog watch face with outlined hands, a date window and two complication slots.
 
 ## Tools
 
