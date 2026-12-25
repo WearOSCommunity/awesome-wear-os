@@ -65,6 +65,7 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 <summary>🪙 Apps with in app purchases (IAP)</summary>
 
 > - [Ferry](https://play.google.com/store/apps/details?id=sk8.nollie.ferry) - Dictate notes and lists on your watch and see your pinned and latest notes, with a tile and complications. Works with Ferry on your phone.
+> - [ScribeKey](https://play.google.com/store/apps/details?id=app.scribekey) - Record a voice note from a Tile or complication, and it arrives on your phone as a transcribed note. Speech to text runs on the phone.
 
 </details>
 
