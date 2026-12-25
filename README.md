@@ -61,6 +61,13 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 - [Herold](https://github.com/chackrahunter/herold) - Toolkit for using a Galaxy Watch with an iPhone and no Google account: iPhone notifications over ANCS, health measurements, an account-free app store and a watch face.
 - [Wear for AnkiDroid](https://play.google.com/store/apps/details?id=fi.nikosavola.wearforankidroid) - Review AnkiDroid flashcards from your wrist, with grades written back to AnkiDroid. Unofficial companion app. [(source code)](https://github.com/nikosavola/Wear-for-AnkiDroid)
 
+<details open>
+<summary>🪙 Apps with in app purchases (IAP)</summary>
+
+> - [Ferry](https://play.google.com/store/apps/details?id=sk8.nollie.ferry) - Dictate notes and lists on your watch and see your pinned and latest notes, with a tile and complications. Works with Ferry on your phone.
+
+</details>
+
 <details>
 <summary>💰 Paid apps</summary>
 
