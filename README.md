@@ -92,6 +92,7 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 - [Always On Display Assessor](https://github.com/gondwanasoft/wff-aod) - Tool for estimating AOD compliance of Watch Face Format screenshots or mockups.
 - [Watch Face Format Boilerplate Project](https://github.com/gondwanasoft/wff-boilerplate) - Empty Watch Face Format (WFF) project; useful for creating new WFF projects.
 - [Wear OS Watch Builder](https://github.com/ibennani/wear-os-watch-builder) - Claude Code skill that writes, validates, builds and sideloads Watch Face Format faces and small apps over Wi-Fi, using only Google's command-line tools (no Android Studio or Gradle).
+- [WearView](https://wristandpocket.dev/wearview/) - Browser preview that puts a screenshot or a shared window on 3D models of 21 Wear OS watches, with safe zone overlays and an always-on display burn-in check. [(source code)](https://github.com/wristandpocket/wearview)
 
 ### Guides
 
