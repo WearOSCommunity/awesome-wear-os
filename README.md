@@ -66,6 +66,7 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 <summary>🪙 Apps with in app purchases (IAP)</summary>
 
 > - [Ferry](https://play.google.com/store/apps/details?id=sk8.nollie.ferry) - Dictate notes and lists on your watch and see your pinned and latest notes, with a tile and complications. Works with Ferry on your phone.
+> - [Now: Time Tracker](https://play.google.com/store/apps/details?id=app.uptonow) - Time tracker where starting one activity stops the last, so only one thing is ever timed. Runs on the watch without the phone, with today's totals and a tile for three categories you pick.
 
 </details>
 
