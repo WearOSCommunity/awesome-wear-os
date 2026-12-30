@@ -48,6 +48,7 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 > - [Empirical Health](https://play.google.com/store/apps/details?id=com.empiricalhealth.EmpiricalHealth) - Optimize your heart health using your WearOS data, including working with real doctors.
 > - [Slopie: 3D Ski Map](https://play.google.com/store/apps/details?id=app.slopie.android) - Record a ski or snowboard day on the watch with GPS and heart rate, and see it on a 3D map of the resort on the phone.
 > - [Vayu: Guided Breathwork](https://play.google.com/store/apps/details?id=com.prana.vayu) - Haptic-guided breathwork that taps each inhale, hold and exhale on your wrist, so you can follow a session with your eyes closed while the watch reads your heart rate.
+> - [Roundbell](https://play.google.com/store/apps/details?id=uk.co.onibaku.roundbell) - Tabata and interval timer that runs on the watch without the phone, with different vibrations for work and rest and a tile for your favourite workout.
 
 </details>
 
