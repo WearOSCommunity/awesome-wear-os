@@ -79,6 +79,13 @@ We welcome all Wear OS projects - free, paid, open or closed source! Check out o
 
 - [SimpleWeather](https://play.google.com/store/apps/details?id=com.thewizrd.simpleweather) - Get your current forecast with additional features. [(source code)](https://github.com/SimpleAppProjects/SimpleWeather-Android)
 
+<details open>
+<summary>🪙 Apps with in app purchases (IAP)</summary>
+
+> - [Mizzle](https://play.google.com/store/apps/details?id=uk.co.onibaku.mizzle) - Weather complications for any watch face, plus a tile.
+
+</details>
+
 ### Music Players
 
 - [Cassette](https://github.com/AdamNiederer/cassette/releases) - A local music player for Wear OS. [(source code)](https://github.com/adamniederer/cassette)
